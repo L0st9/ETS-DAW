@@ -1,0 +1,12 @@
+Algoritmo circulo
+	Repetir
+		Escribir "Dame r1 del circulo"
+		Leer r1
+		Escribir "Dame r2 menor a r1 del circulo"
+		
+	Hasta Que (r2>r1)
+	
+	área=PI*(r1-r2)^2
+	Escribir  "El área de la corona circular es:" área
+	
+FinAlgoritmo
